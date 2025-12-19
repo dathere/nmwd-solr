@@ -166,7 +166,7 @@ attribute with the form `ckan-X.Y` -->
     <field name="metadata_created" type="date" indexed="true" stored="true" multiValued="false"/>
     <field name="metadata_modified" type="date" indexed="true" stored="true" multiValued="false"/>
 
-    <field name="spatial" type="location_rpt" indexed="true" stored="true" multiValued="true"/>
+    <field name="spatial_geom" type="location_rpt" indexed="true" stored="true" multiValued="true"/>
 
     <field name="indexed_ts" type="date" indexed="true" stored="true" default="NOW" multiValued="false"/>
 
